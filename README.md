@@ -23,4 +23,5 @@
 ## Zhodnocení
 
 Tento projek byl velice jednoduchý a nejtežší částí projektu nebyl samotný kód, ale zprovoznění VScodium a git repozitáře a zmobilizování všech zbývajících mozkových buněk při každém dalším problému na který jsem narazil.
+Myslím si že mě projekt naučil hodně o ssh klíčích a git úložišti
 Ohodnotil bych se známkou Vyborně za mou snahu a za to že jsem celý projekt udělal sám.
