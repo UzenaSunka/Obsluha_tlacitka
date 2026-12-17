@@ -8,7 +8,7 @@
 
 ## Schéma zapojení
 
-![schéma zapojení](./docs/7186.png)
+![schéma zapojení](./docs/7186.jpg)
 
 ## Popis funkce
 
