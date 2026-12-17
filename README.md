@@ -1,11 +1,9 @@
 # Obsluha_tlacitka
 
-## Účel/Zadání/Funkce
+## Účel/Zadání
 
-* parní mlátička s elektronickým vstřikováním
-    * pára
-    * píst
-    * mikroprocesor
+
+* Tlačítko přepínající led diodu při zmáčknutí
 
 
 ## Schéma zapojení
@@ -14,20 +12,14 @@
 
 ## Popis funkce
 
-1. ono se to
-2. samo se to
+1. Tlačítko se zmáčkne a BD_S1 se změní na 1 a porovná se s proměnou s1
+2. Přepne se led dioda a psoměná s1 se změní na hodnotu BD_S1 aby nedošlo k nechtěnému problikávání ledky
+3. Při puštění tlačítka se s1 opět přepne na hodnotu DB_S1
 
 ## ToDo
 
-* ještě chybí tamto
+* Už nic nechybý :)
 
 ## Zhodnocení
 
-Na tomto projektu jsem se naučíl jedno a druhé a došlo mi jak funguje třetí.
-Zlepšil jsem se v tamtom.
-
-Svou práci bych ohodnotil chvalitebně, protože jsem nepracoval úplně samostatně,
-ale vše jsem implementoval a prozkoumal.
-
-Svou práci bych ohodnotil výborně. Nepracoval jsem sice samostatně,
-ale nakonec jsem hotový projekt smazal a vytvořil ho celý znovu sám.
+Tento projek byl velice jednoduchý a nejtežší část projektu nebyl samotný kód, ale zprovoznění VScodium a git repozitáře a zmobilizování všech zbývajících mozkových buněk při každém dalším problému na který jsem narazil.
