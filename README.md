@@ -8,7 +8,7 @@
 
 ## Schéma zapojení
 
-![schéma zapojení](./docs/schema.png)
+![schéma zapojení](./docs/7186.png)
 
 ## Popis funkce
 
@@ -18,7 +18,7 @@
 
 ## ToDo
 
-* Už nic nechybý :)
+* Už nic nechybí :)
 
 ## Zhodnocení
 
