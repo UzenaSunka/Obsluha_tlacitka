@@ -3,7 +3,7 @@
 ## Účel/Zadání
 
 
-* Tlačítko přepínající led diodu při zmáčknutí
+* Tlačítko přepínající LED diodu při zmáčknutí
 
 
 ## Schéma zapojení
@@ -12,13 +12,13 @@
 
 ## Popis funkce
 
-1. Tlačítko se zmáčkne a SB_S3 se změní na 1 a porovná se s proměnou s1
-2. Přepne se led dioda a proměná s1 se změní na hodnotu SB_S3 aby nedošlo k nechtěnému problikávání ledky
-3. Při puštění tlačítka se s1 opět přepne na hodnotu SB_S3
+1. Program porovnává proměnou SB_S3 a stav zmáčknutí tlačítka každých 20ms.
+2. Pokud se stav promněné SB_S3 a stav tlačítka liší LED dioda se přepne.
+3. Při puštění tlačítka se proměná SB_S3 opět přepne na hodnotu tlačítka.
 
 ## ToDo
 
-* Už nic nechybí :)
+* Už snad nic nechybí :)
 
 ## Zhodnocení
 
