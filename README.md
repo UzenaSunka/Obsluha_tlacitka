@@ -26,4 +26,4 @@ Tento projek byl velice jednoduchý a nejtežší částí projektu nebyl samotn
 Neměl jsem po ruce Daughterboard tak jsem musel použít Sonboard.
 Bohužel se mi nepovedlo přijít na to proč tlačítko svítí i při vyplém stavu.
 Myslím si že mě projekt naučil hodně o ssh klíčích a git úložišti.
-Ohodnotil bych se známkou Chvalitebně za mou snahu a za to že jsem celý projekt udělal sám, ale bohužel se mi nepovedlo přijít na to proč tlačítko lehce svítí i ve vypnutém stavu.
+Ohodnotil bych se známkou Výborně za mou snahu a za to že jsem celý projekt udělal sám, a povedlo se mi přijít na to proč tlačítko lehce svítilo i ve vypnutém stavu.
